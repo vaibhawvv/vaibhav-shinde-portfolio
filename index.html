@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#11110f">
+    <meta name="description" content="An independent creative technologist exploring the space between thoughtful design and emerging technology.">
+    <title>Vaibhav Shinde® — Creative developer & digital artist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Vaibhav Shinde, home">vs<span>®</span></a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#work">Selected work <span>03</span></a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact <span class="nav-arrow" aria-hidden="true">↗</span></a>
+      </nav>
+      <a class="availability" href="#contact"><span class="availability-dot"></span> Available for select projects</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+        <a href="#work">Selected work <span>03</span></a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero section-wrap" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Independent creative technologist · 2025—26</p>
+          <h1 id="hero-title">Making the<br>digital feel <span class="serif-word">alive.</span></h1>
+          <div class="hero-bottom">
+            <p class="hero-description">I’m <span class="editable-name">Vaibhav Shinde</span> — a designer and developer building expressive digital experiences at the intersection of imagination and technology.</p>
+            <a class="text-link" href="#work">Explore selected work <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="An iridescent three-dimensional planet floating in a field of stars">
+          <canvas id="orb-canvas" aria-hidden="true"></canvas>
+          <div class="art-wash"></div>
+          <div class="art-caption"><span>FIG. 01</span><span>AN EXPERIMENT IN LIGHT</span></div>
+          <span class="art-coordinate">36° 09′ 00.0″ N<br>115° 08′ 00.0″ W</span>
+          <span class="orbit orbit-one"></span><span class="orbit orbit-two"></span>
+        </div>
+        <div class="hero-meta"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 04</span></div>
+      </section>
+
+      <section class="work-section section-wrap" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <div><p class="eyebrow">A few things I’ve made</p><h2 id="work-title">Selected <span class="serif-word">work.</span></h2></div>
+          <p class="section-note">A selection of ideas brought to life<br>with good people, 2022—25.</p>
+        </div>
+        <div class="project-grid">
+          <a class="project-card project-large" href="#contact" aria-label="Discuss project: Serein, an immersive world for still moments">
+            <div class="project-visual visual-serein">
+              <div class="serein-glow"></div><div class="serein-moon"></div>
+              <span class="visual-index">01 — DIGITAL EXPERIENCE</span><span class="visual-open" aria-hidden="true">↗</span>
+              <div class="serein-rings"></div>
+            </div>
+            <div class="project-info"><div><h3>Serein</h3><p>An immersive world for still moments</p></div><span>2025</span></div>
+          </a>
+          <a class="project-card" href="#contact" aria-label="Discuss project: Forma, a new perspective on everyday objects">
+            <div class="project-visual visual-forma">
+              <div class="forma-shape"></div><div class="forma-shadow"></div>
+              <span class="visual-index">02 — ART DIRECTION</span><span class="visual-open" aria-hidden="true">↗</span>
+              <span class="forma-type">A study<br>in softness.</span>
+            </div>
+            <div class="project-info"><div><h3>Forma</h3><p>A new perspective on everyday objects</p></div><span>2024</span></div>
+          </a>
+          <a class="project-card" href="#contact" aria-label="Discuss project: Afterlight, a generative identity in motion">
+            <div class="project-visual visual-afterlight">
+              <div class="afterlight-orb"></div><div class="afterlight-grid"></div>
+              <span class="visual-index">03 — GENERATIVE IDENTITY</span><span class="visual-open" aria-hidden="true">↗</span>
+              <span class="afterlight-word">afterlight<span>®</span></span>
+            </div>
+            <div class="project-info"><div><h3>Afterlight</h3><p>A generative identity in motion</p></div><span>2023</span></div>
+          </a>
+        </div>
+      </section>
+
+      <section class="about-section" id="about" aria-labelledby="about-title">
+        <div class="about-inner section-wrap">
+          <div class="about-mark" aria-hidden="true"><span>CURIOUS<br>BY NATURE</span><span class="mark-star">✳</span><span>CREATIVE<br>BY DESIGN</span></div>
+          <div class="about-copy">
+            <p class="eyebrow">A little about me</p>
+            <h2 id="about-title">Part designer.<br>Part developer.<br><span class="serif-word">All curiosity.</span></h2>
+            <p class="about-description">I turn big, fuzzy ideas into digital things you can see, feel, and interact with. From the first sketch to the final line of code, I bring a little wonder to every detail.</p>
+            <div class="skill-list"><span>Creative development</span><span>Digital experiences</span><span>Generative art</span><span>Visual identity</span><span>3D & motion</span></div>
+            <a class="text-link" href="#contact">A bit more about me <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="about-aside"><span class="aside-index">BASED SOMEWHERE ON EARTH</span><span class="aside-star" aria-hidden="true">✳</span><p>Working everywhere.<br>Making things that feel like somewhere.</p></div>
+        </div>
+      </section>
+
+      <section class="studio-section section-wrap" aria-labelledby="studio-title">
+        <div class="studio-intro">
+          <p class="eyebrow">A little playground</p>
+          <h2 id="studio-title">Curiosity,<br><span class="serif-word">in conversation.</span></h2>
+          <p>Have an idea or just want to explore? My creative companion can help you find a starting point.</p>
+          <span class="demo-label"><span class="demo-dot"></span> INTERACTIVE CONCEPT · LOCAL DEMO</span>
+        </div>
+        <div class="chat-card" aria-label="Creative companion demonstration">
+          <div class="chat-header"><div class="chat-avatar" aria-hidden="true">✳</div><div><strong>Studio companion</strong><span>Creative thinking, on demand</span></div><span class="demo-pill">DEMO</span></div>
+          <div class="chat-messages" id="chat-messages" aria-live="polite" aria-relevant="additions">
+            <div class="message assistant-message"><span class="message-tag">A THOUGHT TO START WITH</span><p>Hey! I’m a little creative-thinking demo. Tell me what you’re making, and I’ll suggest a direction to explore.</p></div>
+          </div>
+          <div class="suggestion-row" aria-label="Try a prompt">
+            <button type="button" class="prompt-chip" data-prompt="I need a visual identity for a music festival">Visual identity</button>
+            <button type="button" class="prompt-chip" data-prompt="Give me an unexpected idea for a portfolio">A fresh idea</button>
+          </div>
+          <form class="chat-form" id="chat-form">
+            <label class="sr-only" for="chat-input">Describe what you’re creating</label>
+            <input id="chat-input" name="prompt" type="text" maxlength="180" placeholder="I’m thinking about..." autocomplete="off">
+            <button type="submit" aria-label="Send message"><span aria-hidden="true">↑</span></button>
+          </form>
+          <p class="chat-disclaimer">Demo only — replies are generated on this device. No AI service is connected.</p>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="contact-inner section-wrap">
+          <p class="eyebrow">Have something in mind?</p>
+          <h2 id="contact-title">Let’s make<br><span class="serif-word">it real.</span></h2>
+          <a class="contact-cta" href="https://www.instagram.com/vaibhawvv/" target="_blank" rel="noopener noreferrer"><span>Message me on Instagram</span><span class="cta-arrow" aria-hidden="true">↗</span></a>
+          <p class="contact-note">Currently open to select collaborations and strange, wonderful ideas.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-wrap">
+      <a class="wordmark footer-mark" href="#home" aria-label="Back to top">vs<span>®</span></a>
+      <p>Independent by design. Curious by default.</p>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/vaibhawvv/" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a>
+        <a href="https://www.behance.net/vaibhawvv" target="_blank" rel="noopener noreferrer">BEHANCE ↗</a>
+        <a href="https://de.pinterest.com/vaibhawvvv/" target="_blank" rel="noopener noreferrer">PINTEREST ↗</a>
+        <a href="#home">BACK TO TOP ↑</a>
+        <span>© <span id="year"></span> VAIBHAV SHINDE</span>
+      </div>
+    </footer>
+  </body>
+</html>

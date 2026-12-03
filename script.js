@@ -11,7 +11,7 @@ function startOrb() {
     powerPreference: "low-power",
   });
   if (!gl) {
-    canvas.style.background = "radial-gradient(circle at 48% 48%, #bcae83 0%, #74634f 11%, #34332c 30%, transparent 61%)";
+    canvas.style.background = "radial-gradient(circle at 48% 48%, #fff0c4 0%, #f7a16b 13%, #e36876 33%, transparent 62%)";
     return;
   }
 
@@ -44,11 +44,11 @@ function startOrb() {
         vec2 star = (cell / vec2(17.0, 9.0) - 0.5) * vec2(1.65, 1.0);
         star.x += sin(time * 0.14 + i) * 0.008;
         float glow = 0.0015 / (length(p - star) + 0.001);
-        color += vec3(0.61, 0.63, 0.50) * glow * step(0.82, sparkle);
+        color += vec3(0.71, 0.39, 0.31) * glow * step(0.82, sparkle);
       }
 
       float outside = length(p) - radius;
-      color += vec3(0.39, 0.36, 0.25) * exp(-max(outside, 0.0) * 14.0) * 0.15;
+      color += vec3(0.72, 0.35, 0.24) * exp(-max(outside, 0.0) * 14.0) * 0.15;
 
       if (d < radius * radius) {
         vec3 point = vec3(p, sqrt(radius * radius - d));
@@ -59,16 +59,16 @@ function startOrb() {
         float fresnel = pow(1.0 - max(normal.z, 0.0), 2.2);
         float bands = sin(normal.y * 24.0 + normal.x * 17.0 + time * 0.24);
         float terrain = smoothstep(-0.25, 0.38, bands + sin(normal.x * 9.0 - normal.z * 13.0) * 0.4);
-        vec3 night = vec3(0.12, 0.15, 0.14);
-        vec3 clay = vec3(0.61, 0.40, 0.25);
-        vec3 sand = vec3(0.76, 0.70, 0.51);
+        vec3 night = vec3(0.35, 0.37, 0.52);
+        vec3 clay = vec3(0.88, 0.39, 0.28);
+        vec3 sand = vec3(0.97, 0.75, 0.48);
         vec3 base = mix(night, mix(clay, sand, terrain * 0.72), smoothstep(-0.25, 0.6, normal.y + normal.x * 0.15));
         float lightFalloff = 0.25 + 0.85 * diffuse;
-        color = base * lightFalloff + vec3(0.64, 0.48, 0.29) * fresnel * 0.48;
+        color = base * lightFalloff + vec3(0.96, 0.70, 0.50) * fresnel * 0.48;
         float glint = pow(max(dot(reflect(-light, normal), vec3(0.0, 0.0, 1.0)), 0.0), 28.0);
-        color += vec3(0.98, 0.84, 0.61) * glint * 0.65;
+        color += vec3(1.0, 0.91, 0.70) * glint * 0.65;
         float edge = smoothstep(radius - 0.012, radius, length(p));
-        color = mix(color, vec3(0.09, 0.09, 0.08), edge * 0.55);
+        color = mix(color, vec3(0.24, 0.20, 0.30), edge * 0.42);
       }
 
       float alpha = d < radius * radius ? 1.0 : clamp(length(color) * 1.8, 0.0, 0.72);
@@ -91,7 +91,7 @@ function startOrb() {
   const vertexShader = createShader(gl.VERTEX_SHADER, vertexSource);
   const fragmentShader = createShader(gl.FRAGMENT_SHADER, fragmentSource);
   if (!vertexShader || !fragmentShader) {
-    canvas.style.background = "radial-gradient(circle at 48% 48%, #bcae83 0%, #74634f 11%, #34332c 30%, transparent 61%)";
+    canvas.style.background = "radial-gradient(circle at 48% 48%, #fff0c4 0%, #f7a16b 13%, #e36876 33%, transparent 62%)";
     return;
   }
 
@@ -101,7 +101,7 @@ function startOrb() {
   gl.attachShader(program, fragmentShader);
   gl.linkProgram(program);
   if (!gl.getProgramParameter(program, gl.LINK_STATUS)) {
-    canvas.style.background = "radial-gradient(circle at 48% 48%, #bcae83 0%, #74634f 11%, #34332c 30%, transparent 61%)";
+    canvas.style.background = "radial-gradient(circle at 48% 48%, #fff0c4 0%, #f7a16b 13%, #e36876 33%, transparent 62%)";
     return;
   }
 
